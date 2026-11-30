@@ -1,0 +1,8 @@
+#!groovy
+
+//noinspection GroovyUnusedAssignment
+@Library("Infrastructure@2.4.3") _
+
+def product = 'ctam'
+
+withInfraPipeline(product) {}
